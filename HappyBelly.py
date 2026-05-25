@@ -59,7 +59,7 @@ st.divider()
 
 # 5. Main Course Section
 st.markdown('<p class="brand-subtitle">Delicious Bowls & Noodles</p>', unsafe_allow_html=True)
-st.h2("🍛 Main Courses")
+st.header("🍛 Main Courses")
 
 m_col1, m_col2, m_col3 = st.columns(3)
 
@@ -99,7 +99,7 @@ st.divider()
 
 # 6. Beverages Section
 st.markdown('<p class="brand-subtitle">Cold & Refreshing</p>', unsafe_allow_html=True)
-st.h2("🍹 Beverages")
+st.header("🍹 Beverages")
 
 b_col1, b_col2, b_col3 = st.columns(3)
 
